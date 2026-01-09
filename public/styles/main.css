@@ -1,0 +1,54 @@
+body{
+    background-color: #181A20;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.player-card{
+    background: #23262F;
+    border: 2px solid #FF4655;
+    border-radius: 18px;
+    box-shadow: 0 4px 24px 0 rgba(0,0,0,0.5);
+    padding: 2rem;
+}
+.middle-content{
+    display: flex;
+    justify-content: center;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size:40vw ;
+    height: 80vh;
+}
+
+.portrait{
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    align-content: center;
+}
+
+h1{
+    display: flex;
+    justify-content: center;
+    color: #F4F4F4;
+    font-family: 'Titan One', 'Arial Black', Arial, sans-serif;
+    letter-spacing: 2px;
+    text-shadow: 0 2px 8px #000;
+}
+
+h4{
+    color: #A3A6B1;
+    max-width: 40vw;
+}
+img{
+    user-select: none;
+    -webkit-user-drag: none;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    pointer-events: auto;
+    border-radius: 10px;
+    box-shadow: 0 2px 12px 0 rgba(255,70,85,0.15);
+}
